@@ -1,2 +1,2 @@
 # AutoCliker.TZ
-Professional auto clicker with visual markers, macros and hotkeys for Windows
+Professional auto clicker with macros and hotkeys for Windows
